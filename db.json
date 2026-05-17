@@ -1,0 +1,59 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Zhibek",
+      "email": "zhibek@test.com",
+      "password": "123"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "JavaScript Workshop",
+      "date": "2025-01-15",
+      "location": "Bishkek",
+      "seats": 16
+    },
+    {
+      "id": 2,
+      "title": "Frontend Bootcamp",
+      "date": "2025-02-01",
+      "location": "Almaty",
+      "seats": 13,
+      "availableSeats": null
+    },
+    {
+      "title": "Morning Yoga",
+      "location": "Central Park",
+      "date": "2026-05-14",
+      "description": "",
+      "seats": 19,
+      "id": 3,
+      "availableSeats": null
+    }
+  ],
+  "bookings": [
+    {
+      "eventId": 1,
+      "title": "JavaScript Workshop",
+      "date": "2025-01-15",
+      "location": "Bishkek",
+      "id": 1
+    },
+    {
+      "eventId": 2,
+      "title": "Frontend Bootcamp",
+      "date": "2025-02-01",
+      "location": "Almaty",
+      "id": 2
+    },
+    {
+      "eventId": 3,
+      "title": "Morning Yoga",
+      "date": "2026-05-14",
+      "location": "Central Park",
+      "id": 3
+    }
+  ]
+}
